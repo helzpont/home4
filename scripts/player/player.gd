@@ -69,7 +69,7 @@ const INVINCIBLE_DURATION: float = 1.0
 const WALL_SLIDE_SPEED: float = 50.0 # Slow descent while wall hanging
 const WALL_CLIMB_SPEED: float = -200.0 # Upward velocity when climbing
 const WALL_CLIMB_DURATION: float = 0.3 # How long wall climb lasts
-const WALL_JUMP_VELOCITY: Vector2 = Vector2(300.0, -350.0) # Jump away from wall
+const WALL_JUMP_VELOCITY: Vector2 = Vector2(300.0, -450.0) # Jump away from wall
 var is_wall_climbing: bool = false
 var wall_climb_timer: float = 0.0
 var wall_direction: int = 0 # -1 = wall on left, 1 = wall on right, 0 = no wall
@@ -193,9 +193,9 @@ func _register_moves() -> void:
 	MotionInputManager.register_move("heavy_attack", [Dir.RIGHT, Dir.DOWN, Dir.DOWN_RIGHT], _on_heavy_attack, grounded_states)
 	MotionInputManager.register_move("heavy_attack_left", [Dir.LEFT, Dir.DOWN, Dir.DOWN_LEFT], _on_heavy_attack, grounded_states)
 	
-	# Dash - double tap forward (grounded)
-	MotionInputManager.register_move("dash_right", [Dir.RIGHT, Dir.NEUTRAL, Dir.RIGHT], _on_dash_right, grounded_states)
-	MotionInputManager.register_move("dash_left", [Dir.LEFT, Dir.NEUTRAL, Dir.LEFT], _on_dash_left, grounded_states)
+	# Dash - double tap forward (grounded) - uses tighter timing window
+	MotionInputManager.register_move("dash_right", [Dir.RIGHT, Dir.NEUTRAL, Dir.RIGHT], _on_dash_right, grounded_states, MotionInputManager.DOUBLE_TAP_WINDOW)
+	MotionInputManager.register_move("dash_left", [Dir.LEFT, Dir.NEUTRAL, Dir.LEFT], _on_dash_left, grounded_states, MotionInputManager.DOUBLE_TAP_WINDOW)
 	
 	# Super jump - charge down then up
 	MotionInputManager.register_move("super_jump", [Dir.DOWN_CHARGE, Dir.UP], _on_super_jump, grounded_states)
@@ -218,9 +218,9 @@ func _register_moves() -> void:
 	MotionInputManager.register_move("dive_kick_right", [Dir.DOWN_RIGHT], _on_dive_kick_right, airborne_states)
 	MotionInputManager.register_move("dive_kick_left", [Dir.DOWN_LEFT], _on_dive_kick_left, airborne_states)
 	
-	# Air dash - double tap in air (once per jump)
-	MotionInputManager.register_move("air_dash_right", [Dir.RIGHT, Dir.NEUTRAL, Dir.RIGHT], _on_air_dash_right, airborne_states)
-	MotionInputManager.register_move("air_dash_left", [Dir.LEFT, Dir.NEUTRAL, Dir.LEFT], _on_air_dash_left, airborne_states)
+	# Air dash - double tap in air (once per jump) - uses tighter timing window
+	MotionInputManager.register_move("air_dash_right", [Dir.RIGHT, Dir.NEUTRAL, Dir.RIGHT], _on_air_dash_right, airborne_states, MotionInputManager.DOUBLE_TAP_WINDOW)
+	MotionInputManager.register_move("air_dash_left", [Dir.LEFT, Dir.NEUTRAL, Dir.LEFT], _on_air_dash_left, airborne_states, MotionInputManager.DOUBLE_TAP_WINDOW)
 	
 	# === COMBO MOVES ===
 	# Shortened inputs that only work during combo window after specific moves
@@ -242,12 +242,16 @@ func _register_moves() -> void:
 	# === WALL MOVES ===
 	var wall_states: Array[String] = ["wall_hanging"]
 	
-	# Wall Jump - press away from wall to jump off (press opposite direction)
+	# Wall Jump - press away from wall to jump off (press opposite direction or diagonal)
 	MotionInputManager.register_move("wall_jump_right", [Dir.RIGHT], _on_wall_jump_right, wall_states)
+	MotionInputManager.register_move("wall_jump_right_up", [Dir.UP_RIGHT], _on_wall_jump_right, wall_states)
 	MotionInputManager.register_move("wall_jump_left", [Dir.LEFT], _on_wall_jump_left, wall_states)
+	MotionInputManager.register_move("wall_jump_left_up", [Dir.UP_LEFT], _on_wall_jump_left, wall_states)
 	
-	# Wall Climb - press up while wall hanging to climb up
+	# Wall Climb - press up while wall hanging to climb up (including diagonals toward wall)
 	MotionInputManager.register_move("wall_climb", [Dir.UP], _on_wall_climb, wall_states)
+	MotionInputManager.register_move("wall_climb_right", [Dir.UP_RIGHT], _on_wall_climb_right, wall_states)
+	MotionInputManager.register_move("wall_climb_left", [Dir.UP_LEFT], _on_wall_climb_left, wall_states)
 	
 	# Wall Drop - press down to let go of wall
 	MotionInputManager.register_move("wall_drop", [Dir.DOWN], _on_wall_drop, wall_states)
@@ -585,6 +589,16 @@ func _on_wall_climb() -> void:
 	wall_climb_timer = WALL_CLIMB_DURATION
 	state_machine.set_state(state_machine.State.WALL_CLIMBING)
 	if jump_sound: jump_sound.play()
+
+## Wall Climb Right - UP_RIGHT diagonal, only works if wall is on the right
+func _on_wall_climb_right() -> void:
+	if wall_direction != 1: return # Wall must be on the right
+	_on_wall_climb()
+
+## Wall Climb Left - UP_LEFT diagonal, only works if wall is on the left
+func _on_wall_climb_left() -> void:
+	if wall_direction != -1: return # Wall must be on the left
+	_on_wall_climb()
 
 ## Wall Drop - let go of the wall and fall
 func _on_wall_drop() -> void:

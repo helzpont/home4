@@ -2148,7 +2148,7 @@ visible = false
 sprite_frames = SubResource("SpriteFrames_2jnsd")
 animation = &"death"
 autoplay = "idle"
-frame_progress = 0.31702238
+frame_progress = 0.9810865
 
 [node name="HitBox" type="Area2D" parent="."]
 collision_layer = 0

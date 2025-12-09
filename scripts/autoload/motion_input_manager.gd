@@ -53,6 +53,7 @@ signal direction_changed(direction: Direction)
 ## Input buffer configuration
 const BUFFER_SIZE: int = 20
 const INPUT_WINDOW: float = 0.8 # seconds to complete a motion
+const DOUBLE_TAP_WINDOW: float = 0.25 # tighter window for double-tap moves like dash
 const DEADZONE: float = 0.3
 const CHARGE_THRESHOLD: float = 0.4 # seconds to hold for charge
 
@@ -356,7 +357,8 @@ func _check_motion_matches() -> void:
 			if current_player_state not in move["allowed_states"]:
 				continue
 		
-		if _matches_pattern(move["pattern"]):
+		var time_window: float = move.get("time_window", INPUT_WINDOW)
+		if _matches_pattern(move["pattern"], time_window):
 			if move["callback"].is_valid():
 				motion_detected.emit(move["name"])
 				move["callback"].call()
@@ -367,7 +369,7 @@ func _check_motion_matches() -> void:
 				# Remove invalid move (object freed)
 				registered_moves.erase(move)
 
-func _matches_pattern(pattern: Array) -> bool:
+func _matches_pattern(pattern: Array, time_window: float = INPUT_WINDOW) -> bool:
 	if pattern.size() > input_buffer.size():
 		return false
 	
@@ -380,8 +382,8 @@ func _matches_pattern(pattern: Array) -> bool:
 	for i in range(input_buffer.size()):
 		var entry: Dictionary = input_buffer[i]
 		
-		# Skip entries outside the input window
-		if current_time - entry["time"] > INPUT_WINDOW:
+		# Skip entries outside the time window for this move
+		if current_time - entry["time"] > time_window:
 			continue
 		
 		if _direction_matches(entry["direction"], pattern[pattern_idx]):
@@ -396,12 +398,14 @@ func _matches_pattern(pattern: Array) -> bool:
 ## @param pattern: Array of Direction enums
 ## @param callback: Function to call when pattern is detected
 ## @param allowed_states: Array of state names where move is allowed (empty = all states)
-func register_move(_name: String, pattern: Array, callback: Callable, allowed_states: Array[String] = []) -> void:
+## @param time_window: Custom time window for this move (defaults to INPUT_WINDOW)
+func register_move(_name: String, pattern: Array, callback: Callable, allowed_states: Array[String] = [], time_window: float = INPUT_WINDOW) -> void:
 	registered_moves.push_back({
 		"name": _name,
 		"pattern": pattern,
 		"callback": callback,
-		"allowed_states": allowed_states
+		"allowed_states": allowed_states,
+		"time_window": time_window
 	})
 
 ## Unregister a move by name

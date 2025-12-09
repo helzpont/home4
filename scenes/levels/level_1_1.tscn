@@ -1,19 +1,11 @@
-[gd_scene load_steps=11 format=3 uid="uid://level_1_1"]
+[gd_scene load_steps=9 format=4 uid="uid://x47d7t2vx12j"]
 
-[ext_resource type="Script" path="res://scripts/levels/base_level.gd" id="1_level_script"]
+[ext_resource type="Script" uid="uid://ymxkcduqhqmk" path="res://scripts/levels/base_level.gd" id="1_level_script"]
 [ext_resource type="PackedScene" uid="uid://c5jc8fxn0vpwx" path="res://scenes/entities/player.tscn" id="2_player"]
 [ext_resource type="PackedScene" uid="uid://d2y5v6k8m3nxp" path="res://scenes/ui/debug_overlay.tscn" id="3_debug"]
 [ext_resource type="AudioStream" uid="uid://bc1nyabkq12lu" path="res://assets/audio/Nature_Essentials_NOX_SOUND/Ambiance_Cave_Deep_Loop_Stereo.wav" id="4_bgm"]
-[ext_resource type="PackedScene" uid="uid://pause_menu_scene" path="res://scenes/ui/pause_menu.tscn" id="5_pause_menu"]
-
-[sub_resource type="RectangleShape2D" id="platform_small"]
-size = Vector2(128, 32)
-
-[sub_resource type="RectangleShape2D" id="platform_medium"]
-size = Vector2(192, 32)
-
-[sub_resource type="RectangleShape2D" id="platform_large"]
-size = Vector2(320, 32)
+[ext_resource type="PackedScene" path="res://scenes/ui/pause_menu.tscn" id="5_pause_menu"]
+[ext_resource type="TileSet" uid="uid://bwdt6afu7u64h" path="res://assets/Mossy Tileset/mossy_tileset.tres" id="6_tileset"]
 
 [sub_resource type="RectangleShape2D" id="wall_shape"]
 size = Vector2(32, 600)
@@ -25,6 +17,7 @@ size = Vector2(64, 96)
 script = ExtResource("1_level_script")
 next_level_path = "res://scenes/levels/level_1_2.tscn"
 level_name = "1-1: First Steps"
+fall_death_y = 600.0
 
 [node name="Background" type="ColorRect" parent="."]
 z_index = -10
@@ -39,8 +32,13 @@ stream = ExtResource("4_bgm")
 autoplay = true
 
 [node name="PauseMenu" parent="." instance=ExtResource("5_pause_menu")]
+visible = false
 
 [node name="DebugOverlay" parent="." instance=ExtResource("3_debug")]
+visible = false
+
+[node name="SpawnPoint" type="Marker2D" parent="."]
+position = Vector2(100, 350)
 
 [node name="Player" parent="." instance=ExtResource("2_player")]
 position = Vector2(100, 350)
@@ -52,126 +50,13 @@ limit_right = 2000
 limit_bottom = 500
 position_smoothing_enabled = true
 
-[node name="Platforms" type="Node2D" parent="."]
-
-[node name="Ground1" type="StaticBody2D" parent="Platforms"]
-position = Vector2(200, 400)
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Platforms/Ground1"]
-shape = SubResource("platform_large")
-
-[node name="ColorRect" type="ColorRect" parent="Platforms/Ground1"]
-offset_left = -160.0
-offset_top = -16.0
-offset_right = 160.0
-offset_bottom = 16.0
-color = Color(0.35, 0.45, 0.3, 1)
-
-[node name="Platform1" type="StaticBody2D" parent="Platforms"]
-position = Vector2(450, 350)
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Platforms/Platform1"]
-shape = SubResource("platform_medium")
-
-[node name="ColorRect" type="ColorRect" parent="Platforms/Platform1"]
-offset_left = -96.0
-offset_top = -16.0
-offset_right = 96.0
-offset_bottom = 16.0
-color = Color(0.4, 0.5, 0.35, 1)
-
-[node name="Platform2" type="StaticBody2D" parent="Platforms"]
-position = Vector2(650, 300)
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Platforms/Platform2"]
-shape = SubResource("platform_medium")
-
-[node name="ColorRect" type="ColorRect" parent="Platforms/Platform2"]
-offset_left = -96.0
-offset_top = -16.0
-offset_right = 96.0
-offset_bottom = 16.0
-color = Color(0.4, 0.5, 0.35, 1)
-
-[node name="Platform3" type="StaticBody2D" parent="Platforms"]
-position = Vector2(850, 350)
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Platforms/Platform3"]
-shape = SubResource("platform_medium")
-
-[node name="ColorRect" type="ColorRect" parent="Platforms/Platform3"]
-offset_left = -96.0
-offset_top = -16.0
-offset_right = 96.0
-offset_bottom = 16.0
-color = Color(0.4, 0.5, 0.35, 1)
-
-[node name="Ground2" type="StaticBody2D" parent="Platforms"]
-position = Vector2(1100, 400)
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Platforms/Ground2"]
-shape = SubResource("platform_large")
-
-[node name="ColorRect" type="ColorRect" parent="Platforms/Ground2"]
-offset_left = -160.0
-offset_top = -16.0
-offset_right = 160.0
-offset_bottom = 16.0
-color = Color(0.35, 0.45, 0.3, 1)
-
-[node name="Platform4" type="StaticBody2D" parent="Platforms"]
-position = Vector2(1350, 320)
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Platforms/Platform4"]
-shape = SubResource("platform_small")
-
-[node name="ColorRect" type="ColorRect" parent="Platforms/Platform4"]
-offset_left = -64.0
-offset_top = -16.0
-offset_right = 64.0
-offset_bottom = 16.0
-color = Color(0.4, 0.5, 0.35, 1)
-
-[node name="Platform5" type="StaticBody2D" parent="Platforms"]
-position = Vector2(1500, 260)
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Platforms/Platform5"]
-shape = SubResource("platform_small")
-
-[node name="ColorRect" type="ColorRect" parent="Platforms/Platform5"]
-offset_left = -64.0
-offset_top = -16.0
-offset_right = 64.0
-offset_bottom = 16.0
-color = Color(0.4, 0.5, 0.35, 1)
-
-[node name="Platform6" type="StaticBody2D" parent="Platforms"]
-position = Vector2(1700, 320)
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Platforms/Platform6"]
-shape = SubResource("platform_medium")
-
-[node name="ColorRect" type="ColorRect" parent="Platforms/Platform6"]
-offset_left = -96.0
-offset_top = -16.0
-offset_right = 96.0
-offset_bottom = 16.0
-color = Color(0.4, 0.5, 0.35, 1)
-
-[node name="GoalPlatform" type="StaticBody2D" parent="Platforms"]
-position = Vector2(1900, 350)
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Platforms/GoalPlatform"]
-shape = SubResource("platform_medium")
-
-[node name="ColorRect" type="ColorRect" parent="Platforms/GoalPlatform"]
-offset_left = -96.0
-offset_top = -16.0
-offset_right = 96.0
-offset_bottom = 16.0
-color = Color(0.3, 0.6, 0.35, 1)
+[node name="TileMapLayer" type="TileMapLayer" parent="."]
+scale = Vector2(0.0625, 0.0625)
+tile_map_data = PackedByteArray("AAABAAwAAAAAAAAAAAACAAwAAAABAAAAAAADAAwAAAABAAAAAAAEAAwAAAABAAAAAAAFAAwAAAABAAAAAAAGAAwAAAABAAAAAAAHAAwAAAABAAAAAAAIAAwAAAABAAAAAAAJAAwAAAABAAAAAAAKAAwAAAABAAAAAAALAAwAAAACAAAAAAARAAoAAAACAAAAAAAQAAoAAAABAAAAAAAPAAoAAAABAAAAAAAOAAoAAAABAAAAAAANAAoAAAABAAAAAAAMAAoAAAABAAAAAAALAAoAAAABAAAAAAAKAAoAAAAAAAAAAAARAAgAAAAAAAAAAAASAAgAAAABAAAAAAATAAgAAAABAAAAAAAUAAgAAAABAAAAAAAVAAgAAAABAAAAAAAWAAgAAAABAAAAAAAXAAgAAAACAAAAAAAdAAoAAAACAAAAAAAcAAoAAAABAAAAAAAbAAoAAAABAAAAAAAaAAoAAAABAAAAAAAZAAoAAAABAAAAAAAYAAoAAAABAAAAAAAXAAoAAAAAAAAAAAAdAAwAAAAAAAAAAAAeAAwAAAABAAAAAAAfAAwAAAABAAAAAAAgAAwAAAABAAAAAAAhAAwAAAABAAAAAAAiAAwAAAABAAAAAAAjAAwAAAABAAAAAAAkAAwAAAABAAAAAAAlAAwAAAABAAAAAAAmAAwAAAABAAAAAAAnAAwAAAACAAAAAAArAAkAAAACAAAAAAAqAAkAAAABAAAAAAAtAAcAAAAAAAAAAAAwAAcAAAACAAAAAAAuAAcAAAABAAAAAAAvAAcAAAABAAAAAAAzAAkAAAABAAAAAAA0AAkAAAABAAAAAAA1AAkAAAABAAAAAAA2AAkAAAABAAAAAAA3AAkAAAACAAAAAAAyAAkAAAAAAAAAAAA+AAoAAAACAAAAAAA5AAoAAAAAAAAAAAA6AAoAAAABAAAAAAA7AAoAAAABAAAAAAA8AAoAAAABAAAAAAA9AAoAAAABAAAAAAD///3/AAACAAAAAAD///7/AAACAAEAAAD/////AAACAAEAAAD//wAAAAACAAEAAAD//wEAAAACAAEAAAD//wIAAAACAAEAAAD//wMAAAACAAEAAAD//wQAAAACAAEAAAD//wUAAAACAAEAAAD//wYAAAACAAEAAAD//wcAAAACAAEAAAD//wgAAAACAAEAAAD//wkAAAACAAEAAAD//woAAAACAAEAAAD//wsAAAACAAEAAAD//wwAAAACAAEAAAD//w0AAAACAAEAAAD//w4AAAACAAEAAAD//w8AAAACAAIAAAAoAAoAAAAAAAAAAAApAAoAAAADAAYAAAApAAkAAAAAAAAAAAA=")
+tile_set = ExtResource("6_tileset")
 
 [node name="Walls" type="Node2D" parent="."]
+visible = false
 
 [node name="LeftWall" type="StaticBody2D" parent="Walls"]
 position = Vector2(-16, 200)

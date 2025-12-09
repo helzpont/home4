@@ -1,4 +1,4 @@
-[gd_scene load_steps=12 format=3 uid="uid://level_1_2"]
+[gd_scene load_steps=13 format=3 uid="uid://level_1_2"]
 
 [ext_resource type="Script" path="res://scripts/levels/base_level.gd" id="1_level_script"]
 [ext_resource type="PackedScene" uid="uid://c5jc8fxn0vpwx" path="res://scenes/entities/player.tscn" id="2_player"]
@@ -6,6 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://d2y5v6k8m3nxp" path="res://scenes/ui/debug_overlay.tscn" id="4_debug"]
 [ext_resource type="AudioStream" uid="uid://bc1nyabkq12lu" path="res://assets/audio/Nature_Essentials_NOX_SOUND/Ambiance_Cave_Deep_Loop_Stereo.wav" id="5_bgm"]
 [ext_resource type="PackedScene" uid="uid://pause_menu_scene" path="res://scenes/ui/pause_menu.tscn" id="6_pause_menu"]
+[ext_resource type="TileSet" uid="uid://bwdt6afu7u64h" path="res://assets/Mossy Tileset/mossy_tileset.tres" id="7_tileset"]
 
 [sub_resource type="RectangleShape2D" id="platform_small"]
 size = Vector2(128, 32)
@@ -24,8 +25,9 @@ size = Vector2(64, 96)
 
 [node name="Level_1_2" type="Node2D"]
 script = ExtResource("1_level_script")
-next_level_path = ""
+next_level_path = "res://scenes/levels/level_1_3.tscn"
 level_name = "1-2: Dash Forward"
+fall_death_y = 600.0
 
 [node name="Background" type="ColorRect" parent="."]
 z_index = -10
@@ -43,6 +45,9 @@ autoplay = true
 
 [node name="DebugOverlay" parent="." instance=ExtResource("4_debug")]
 
+[node name="SpawnPoint" type="Marker2D" parent="."]
+position = Vector2(100, 350)
+
 [node name="Player" parent="." instance=ExtResource("2_player")]
 position = Vector2(100, 350)
 
@@ -52,6 +57,10 @@ limit_left = 0
 limit_right = 2400
 limit_bottom = 500
 position_smoothing_enabled = true
+
+[node name="TileMapLayer" type="TileMapLayer" parent="."]
+scale = Vector2(0.0625, 0.0625)
+tile_set = ExtResource("7_tileset")
 
 [node name="Platforms" type="Node2D" parent="."]
 

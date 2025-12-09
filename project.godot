@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="Hope5 - Motion Platformer"
-run/main_scene="res://scenes/levels/test_level.tscn"
+run/main_scene="uid://b8j4k5l6m7n8"
 config/features=PackedStringArray("4.5", "Forward Plus")
 config/icon="res://icon.svg"
 
