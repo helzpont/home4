@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://68podaogcw56"
+path="res://.godot/imported/Stab_Crash_2.wav-378456e5e693d89d57b3116624ea6861.sample"
+
+[deps]
+
+source_file="res://assets/audio/SFX PACK VOL 2/WAV/Stab_Crash_2.wav"
+dest_files=["res://.godot/imported/Stab_Crash_2.wav-378456e5e693d89d57b3116624ea6861.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://dcshyt7e8im8s"
+path="res://.godot/imported/Stab_Surprise_2.ogg-39ad4941a502303f512c3a531d1ca4d7.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/SFX PACK VOL 2/OGG/Stab_Surprise_2.ogg"
+dest_files=["res://.godot/imported/Stab_Surprise_2.ogg-39ad4941a502303f512c3a531d1ca4d7.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

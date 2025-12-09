@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://fn2hiq6qsgm2"
+path="res://.godot/imported/Hit_Impact_1.wav-c8d8d3b2782d073689ed0fd6c2e4323e.sample"
+
+[deps]
+
+source_file="res://assets/audio/SFX PACK VOL 1/WAV/Hit_Impact_1.wav"
+dest_files=["res://.godot/imported/Hit_Impact_1.wav-c8d8d3b2782d073689ed0fd6c2e4323e.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://4072oa3whq2"
+path="res://.godot/imported/Shot_Gun_1.ogg-4e192f060a575c8312c56f9ee91505b2.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/SFX PACK VOL 2/OGG/Shot_Gun_1.ogg"
+dest_files=["res://.godot/imported/Shot_Gun_1.ogg-4e192f060a575c8312c56f9ee91505b2.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

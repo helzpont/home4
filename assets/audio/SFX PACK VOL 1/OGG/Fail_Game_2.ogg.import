@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://crhb1qrmn8tby"
+path="res://.godot/imported/Fail_Game_2.ogg-048b9bb47133a049b38aeb8a9200f1d3.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/SFX PACK VOL 1/OGG/Fail_Game_2.ogg"
+dest_files=["res://.godot/imported/Fail_Game_2.ogg-048b9bb47133a049b38aeb8a9200f1d3.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

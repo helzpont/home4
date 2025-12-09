@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://c8qox8r5bafaw"
+path="res://.godot/imported/Bell_Ring_2.ogg-e4454050eb4fa8ed79233fafdcebaa16.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/SFX PACK VOL 2/OGG/Bell_Ring_2.ogg"
+dest_files=["res://.godot/imported/Bell_Ring_2.ogg-e4454050eb4fa8ed79233fafdcebaa16.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

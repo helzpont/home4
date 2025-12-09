@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://8j8c4fiohnl7"
+path="res://.godot/imported/Shake_Place_3.ogg-e9f053d673a82567a3af58d3785ca07c.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/SFX PACK VOL 2/OGG/Shake_Place_3.ogg"
+dest_files=["res://.godot/imported/Shake_Place_3.ogg-e9f053d673a82567a3af58d3785ca07c.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

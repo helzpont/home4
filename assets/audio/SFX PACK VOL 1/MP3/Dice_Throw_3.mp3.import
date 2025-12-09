@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://c8bwk5a32jo1p"
+path="res://.godot/imported/Dice_Throw_3.mp3-bc97dd3adb212c07c0d25d10b653140f.mp3str"
+
+[deps]
+
+source_file="res://assets/audio/SFX PACK VOL 1/MP3/Dice_Throw_3.mp3"
+dest_files=["res://.godot/imported/Dice_Throw_3.mp3-bc97dd3adb212c07c0d25d10b653140f.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

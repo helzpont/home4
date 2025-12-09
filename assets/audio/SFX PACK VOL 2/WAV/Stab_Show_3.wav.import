@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://g4d2qyq22icn"
+path="res://.godot/imported/Stab_Show_3.wav-3de20ae1f88b6a3227f51470d6541851.sample"
+
+[deps]
+
+source_file="res://assets/audio/SFX PACK VOL 2/WAV/Stab_Show_3.wav"
+dest_files=["res://.godot/imported/Stab_Show_3.wav-3de20ae1f88b6a3227f51470d6541851.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

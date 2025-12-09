@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://stvrgdi5e1kl"
+path="res://.godot/imported/Allert_Low_2.ogg-0a3d3bc7272a4764e08da8fea382517a.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/SFX PACK VOL 2/OGG/Allert_Low_2.ogg"
+dest_files=["res://.godot/imported/Allert_Low_2.ogg-0a3d3bc7272a4764e08da8fea382517a.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

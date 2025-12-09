@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://cxqv402dtq6hx"
+path="res://.godot/imported/DavidKBD - Code injection Pack - 05 - Into the Code Abyss-loop.ogg-0afb154856ffefdc8264ef96918b875d.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/old school/DavidKBD - Code injection Pack - 05 - Into the Code Abyss-loop.ogg"
+dest_files=["res://.godot/imported/DavidKBD - Code injection Pack - 05 - Into the Code Abyss-loop.ogg-0afb154856ffefdc8264ef96918b875d.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

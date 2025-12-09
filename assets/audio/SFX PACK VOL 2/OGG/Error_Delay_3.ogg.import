@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://divfc6s1cu2rd"
+path="res://.godot/imported/Error_Delay_3.ogg-089d33bc30592c3dc06ecfdbf5f5478d.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/SFX PACK VOL 2/OGG/Error_Delay_3.ogg"
+dest_files=["res://.godot/imported/Error_Delay_3.ogg-089d33bc30592c3dc06ecfdbf5f5478d.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

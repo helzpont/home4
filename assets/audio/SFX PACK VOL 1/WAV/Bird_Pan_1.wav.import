@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://7pm2rs841nc1"
+path="res://.godot/imported/Bird_Pan_1.wav-408b41d9960b84aadb30210d57dd122d.sample"
+
+[deps]
+
+source_file="res://assets/audio/SFX PACK VOL 1/WAV/Bird_Pan_1.wav"
+dest_files=["res://.godot/imported/Bird_Pan_1.wav-408b41d9960b84aadb30210d57dd122d.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://dvudfvm1pa5j0"
+path="res://.godot/imported/Bongo_item_error_3.wav-e3fd3875108bf3ce28963396b5d09aa3.sample"
+
+[deps]
+
+source_file="res://assets/audio/SFX PACK VOL 2/WAV/Bongo_item_error_3.wav"
+dest_files=["res://.godot/imported/Bongo_item_error_3.wav-e3fd3875108bf3ce28963396b5d09aa3.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

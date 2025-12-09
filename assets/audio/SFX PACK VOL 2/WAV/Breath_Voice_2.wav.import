@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://bcygsri0ksp7c"
+path="res://.godot/imported/Breath_Voice_2.wav-4ad3ca5ada841a087305293fd735d7aa.sample"
+
+[deps]
+
+source_file="res://assets/audio/SFX PACK VOL 2/WAV/Breath_Voice_2.wav"
+dest_files=["res://.godot/imported/Breath_Voice_2.wav-4ad3ca5ada841a087305293fd735d7aa.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

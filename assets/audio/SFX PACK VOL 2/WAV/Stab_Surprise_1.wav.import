@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://ba74u3v22wg54"
+path="res://.godot/imported/Stab_Surprise_1.wav-ab1b845f18b3c0e17e13642edb6bf1dc.sample"
+
+[deps]
+
+source_file="res://assets/audio/SFX PACK VOL 2/WAV/Stab_Surprise_1.wav"
+dest_files=["res://.godot/imported/Stab_Surprise_1.wav-ab1b845f18b3c0e17e13642edb6bf1dc.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://drl505hq2yvr6"
+path="res://.godot/imported/Buzz_Step_3.mp3-b9b16216d4924b96efdd2178362c6ed8.mp3str"
+
+[deps]
+
+source_file="res://assets/audio/SFX PACK VOL 2/MP3/Buzz_Step_3.mp3"
+dest_files=["res://.godot/imported/Buzz_Step_3.mp3-b9b16216d4924b96efdd2178362c6ed8.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

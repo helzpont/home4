@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://dkfko0ngay4s7"
+path="res://.godot/imported/Shot_Blunt_23.ogg-18be8d5e2788d6c2acf0726c15031470.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/SFX PACK VOL 2/OGG/Shot_Blunt_23.ogg"
+dest_files=["res://.godot/imported/Shot_Blunt_23.ogg-18be8d5e2788d6c2acf0726c15031470.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

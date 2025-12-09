@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://dlwes34slqkmj"
+path="res://.godot/imported/Allert_Dub_2.ogg-9150bd3e5659c860c240d648f6fe8889.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/SFX PACK VOL 2/OGG/Allert_Dub_2.ogg"
+dest_files=["res://.godot/imported/Allert_Dub_2.ogg-9150bd3e5659c860c240d648f6fe8889.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

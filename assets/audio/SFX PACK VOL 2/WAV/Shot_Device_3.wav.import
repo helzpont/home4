@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://ta4fhpaf58g6"
+path="res://.godot/imported/Shot_Device_3.wav-10cf6348cbb7959aa7e86c53e79e061a.sample"
+
+[deps]
+
+source_file="res://assets/audio/SFX PACK VOL 2/WAV/Shot_Device_3.wav"
+dest_files=["res://.godot/imported/Shot_Device_3.wav-10cf6348cbb7959aa7e86c53e79e061a.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

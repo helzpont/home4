@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://ci4ol6dkk15an"
+path="res://.godot/imported/Dice_Throw_2.ogg-eafc6be8ef2f1c07bdfa2c3dd692f418.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/SFX PACK VOL 1/OGG/Dice_Throw_2.ogg"
+dest_files=["res://.godot/imported/Dice_Throw_2.ogg-eafc6be8ef2f1c07bdfa2c3dd692f418.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

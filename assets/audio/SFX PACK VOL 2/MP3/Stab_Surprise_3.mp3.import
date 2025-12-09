@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dh00wjqx8rjpv"
+path="res://.godot/imported/Stab_Surprise_3.mp3-788596e9bbcc2bcaea12a6795ee8ef89.mp3str"
+
+[deps]
+
+source_file="res://assets/audio/SFX PACK VOL 2/MP3/Stab_Surprise_3.mp3"
+dest_files=["res://.godot/imported/Stab_Surprise_3.mp3-788596e9bbcc2bcaea12a6795ee8ef89.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

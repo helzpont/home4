@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://djrj525hii3ol"
+path="res://.godot/imported/Rev_Sweep_2.ogg-c781d7d1dad76052642ec61a17860f96.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/SFX PACK VOL 1/OGG/Rev_Sweep_2.ogg"
+dest_files=["res://.godot/imported/Rev_Sweep_2.ogg-c781d7d1dad76052642ec61a17860f96.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

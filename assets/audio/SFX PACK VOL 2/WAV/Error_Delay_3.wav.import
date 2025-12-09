@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://dolkod7dl8e6j"
+path="res://.godot/imported/Error_Delay_3.wav-3771161013211469b010b4a7877c7ed7.sample"
+
+[deps]
+
+source_file="res://assets/audio/SFX PACK VOL 2/WAV/Error_Delay_3.wav"
+dest_files=["res://.godot/imported/Error_Delay_3.wav-3771161013211469b010b4a7877c7ed7.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

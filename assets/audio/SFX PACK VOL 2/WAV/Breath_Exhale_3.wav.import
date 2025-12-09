@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://cak41uqsrgrsd"
+path="res://.godot/imported/Breath_Exhale_3.wav-7b029892136eb591c42d2801331e315b.sample"
+
+[deps]
+
+source_file="res://assets/audio/SFX PACK VOL 2/WAV/Breath_Exhale_3.wav"
+dest_files=["res://.godot/imported/Breath_Exhale_3.wav-7b029892136eb591c42d2801331e315b.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

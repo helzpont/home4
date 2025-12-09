@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cbj5dqot6jupd"
+path="res://.godot/imported/Gun_Lock_2.mp3-e2c1b92c76c8392e606299fa73b79a73.mp3str"
+
+[deps]
+
+source_file="res://assets/audio/SFX PACK VOL 1/MP3/Gun_Lock_2.mp3"
+dest_files=["res://.godot/imported/Gun_Lock_2.mp3-e2c1b92c76c8392e606299fa73b79a73.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

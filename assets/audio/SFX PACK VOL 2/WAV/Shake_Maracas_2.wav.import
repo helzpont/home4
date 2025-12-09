@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://1eusddqpbkx4"
+path="res://.godot/imported/Shake_Maracas_2.wav-53d7e6a8279ddbe18e2e77881c2a4b21.sample"
+
+[deps]
+
+source_file="res://assets/audio/SFX PACK VOL 2/WAV/Shake_Maracas_2.wav"
+dest_files=["res://.godot/imported/Shake_Maracas_2.wav-53d7e6a8279ddbe18e2e77881c2a4b21.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

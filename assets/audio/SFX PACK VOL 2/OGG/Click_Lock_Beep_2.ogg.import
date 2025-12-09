@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://balbniafdfxgg"
+path="res://.godot/imported/Click_Lock_Beep_2.ogg-5979b664b70f4f9a951e0a1e007a3166.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/SFX PACK VOL 2/OGG/Click_Lock_Beep_2.ogg"
+dest_files=["res://.godot/imported/Click_Lock_Beep_2.ogg-5979b664b70f4f9a951e0a1e007a3166.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

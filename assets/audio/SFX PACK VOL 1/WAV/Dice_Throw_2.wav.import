@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://mvbis3jk627g"
+path="res://.godot/imported/Dice_Throw_2.wav-d95f599c07235f8d1dc2d8e4bcdd2c34.sample"
+
+[deps]
+
+source_file="res://assets/audio/SFX PACK VOL 1/WAV/Dice_Throw_2.wav"
+dest_files=["res://.godot/imported/Dice_Throw_2.wav-d95f599c07235f8d1dc2d8e4bcdd2c34.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://bpv4jseexdlb0"
+path="res://.godot/imported/Click_Unlock_3.ogg-4e99b53dd533dbfcb9c78c5cc973bc23.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/SFX PACK VOL 2/OGG/Click_Unlock_3.ogg"
+dest_files=["res://.godot/imported/Click_Unlock_3.ogg-4e99b53dd533dbfcb9c78c5cc973bc23.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

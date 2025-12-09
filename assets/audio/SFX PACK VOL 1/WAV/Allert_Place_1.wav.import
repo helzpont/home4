@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://dgqfnp85a3lf1"
+path="res://.godot/imported/Allert_Place_1.wav-8f864aa05463404d7838332fdd55c7a2.sample"
+
+[deps]
+
+source_file="res://assets/audio/SFX PACK VOL 1/WAV/Allert_Place_1.wav"
+dest_files=["res://.godot/imported/Allert_Place_1.wav-8f864aa05463404d7838332fdd55c7a2.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

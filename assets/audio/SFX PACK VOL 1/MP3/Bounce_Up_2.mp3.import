@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cd34y6owei4f5"
+path="res://.godot/imported/Bounce_Up_2.mp3-c38982aa9bb6ca8db5c5e78b4a54689d.mp3str"
+
+[deps]
+
+source_file="res://assets/audio/SFX PACK VOL 1/MP3/Bounce_Up_2.mp3"
+dest_files=["res://.godot/imported/Bounce_Up_2.mp3-c38982aa9bb6ca8db5c5e78b4a54689d.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

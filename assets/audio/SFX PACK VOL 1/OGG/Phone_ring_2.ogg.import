@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://blwycfere7kk4"
+path="res://.godot/imported/Phone_ring_2.ogg-94a1f5816a6edaef3699e7759846cade.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/SFX PACK VOL 1/OGG/Phone_ring_2.ogg"
+dest_files=["res://.godot/imported/Phone_ring_2.ogg-94a1f5816a6edaef3699e7759846cade.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

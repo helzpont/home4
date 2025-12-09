@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://b2ubv5q5h2gix"
+path="res://.godot/imported/Hit_Impact_3.mp3-194be2f3aa023d51c1b9b796465803bc.mp3str"
+
+[deps]
+
+source_file="res://assets/audio/SFX PACK VOL 1/MP3/Hit_Impact_3.mp3"
+dest_files=["res://.godot/imported/Hit_Impact_3.mp3-194be2f3aa023d51c1b9b796465803bc.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://ebdcjya6jon"
+path="res://.godot/imported/Glass_Break_3.mp3-f6df2f937c8d82b9a716ca1350ae22bf.mp3str"
+
+[deps]
+
+source_file="res://assets/audio/SFX PACK VOL 1/MP3/Glass_Break_3.mp3"
+dest_files=["res://.godot/imported/Glass_Break_3.mp3-f6df2f937c8d82b9a716ca1350ae22bf.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

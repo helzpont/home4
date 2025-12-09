@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://b3twuesy6mva2"
+path="res://.godot/imported/Hit_Impact_1.ogg-027930627a6f93f10aad49b74cc8adcf.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/SFX PACK VOL 1/OGG/Hit_Impact_1.ogg"
+dest_files=["res://.godot/imported/Hit_Impact_1.ogg-027930627a6f93f10aad49b74cc8adcf.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

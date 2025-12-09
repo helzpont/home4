@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://c7ft5l5flbpn1"
+path="res://.godot/imported/Glass_Break_1.ogg-98ffc6899ad874aed4ee134fd5da093a.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/SFX PACK VOL 1/OGG/Glass_Break_1.ogg"
+dest_files=["res://.godot/imported/Glass_Break_1.ogg-98ffc6899ad874aed4ee134fd5da093a.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

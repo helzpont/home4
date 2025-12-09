@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://dfktyi1f2gu4i"
+path="res://.godot/imported/Stab_Show_1.ogg-2182ce5ff7324fda5b386d66e55e9d98.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/SFX PACK VOL 2/OGG/Stab_Show_1.ogg"
+dest_files=["res://.godot/imported/Stab_Show_1.ogg-2182ce5ff7324fda5b386d66e55e9d98.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

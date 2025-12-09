@@ -1,0 +1,29 @@
+All characters are made on canvas 80x64.
+
+All characters have the following animations.
+
+Idle - 8 Frames
+Idle 2 - 8 Frames
+Walk - 8 Frames
+Run - 8 Frames
+Jump - 11 Frames
+Jump Attack - 6 Frames
+Jump Attack 2 - 5 Frames
+Crouch - 5 Frames
+Crouch Attack - 10 Frames
+Attack - 7 Frames
+Attack 2 - 5 Frames
+Attack 3 - 8 Frames
+Spell - 16 Frames
+Spell 2 - 13 Frames
+Idle Block - 12 Frames
+Block - 6 Frames
+Slide - 10 Frames
+HP Recovery - 10 Frames
+MP Recovery - 10 Frames
+Wall Hang - 8 Frames
+Wall Climb - 6 Frames
+Ladder Climb - 8 Frames
+Hit - 2 Frames
+Death - 7 Frames
+Getting Up - 7 Frames

@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://cymeqbfqc416"
+path="res://.godot/imported/Sub_Spring_1.ogg-736aeac97ecfc7df8498bd97f69462db.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/SFX PACK VOL 1/OGG/Sub_Spring_1.ogg"
+dest_files=["res://.godot/imported/Sub_Spring_1.ogg-736aeac97ecfc7df8498bd97f69462db.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

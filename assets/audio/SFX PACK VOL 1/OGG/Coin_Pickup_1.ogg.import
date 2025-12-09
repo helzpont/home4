@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://ccqpgpcnkucwu"
+path="res://.godot/imported/Coin_Pickup_1.ogg-469625ae62e831b8898cdc2ea50da936.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/SFX PACK VOL 1/OGG/Coin_Pickup_1.ogg"
+dest_files=["res://.godot/imported/Coin_Pickup_1.ogg-469625ae62e831b8898cdc2ea50da936.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

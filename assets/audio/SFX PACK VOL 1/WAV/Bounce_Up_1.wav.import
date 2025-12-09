@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://imh8vive48wy"
+path="res://.godot/imported/Bounce_Up_1.wav-9356b7d2904a491207d322d308288f1f.sample"
+
+[deps]
+
+source_file="res://assets/audio/SFX PACK VOL 1/WAV/Bounce_Up_1.wav"
+dest_files=["res://.godot/imported/Bounce_Up_1.wav-9356b7d2904a491207d322d308288f1f.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

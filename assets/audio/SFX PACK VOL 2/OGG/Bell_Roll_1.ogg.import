@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://b2gw0fmk1bhtt"
+path="res://.godot/imported/Bell_Roll_1.ogg-21d9b9313ef4e90610e7b92dba8f6560.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/SFX PACK VOL 2/OGG/Bell_Roll_1.ogg"
+dest_files=["res://.godot/imported/Bell_Roll_1.ogg-21d9b9313ef4e90610e7b92dba8f6560.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

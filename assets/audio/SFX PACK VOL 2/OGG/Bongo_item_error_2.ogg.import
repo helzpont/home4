@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://c78o1w3i7hcga"
+path="res://.godot/imported/Bongo_item_error_2.ogg-9ab6d1c87a321c46eed1206211e18f40.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/SFX PACK VOL 2/OGG/Bongo_item_error_2.ogg"
+dest_files=["res://.godot/imported/Bongo_item_error_2.ogg-9ab6d1c87a321c46eed1206211e18f40.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

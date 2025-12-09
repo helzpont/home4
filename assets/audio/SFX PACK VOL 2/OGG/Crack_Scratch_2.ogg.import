@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://8fmryg0qgfte"
+path="res://.godot/imported/Crack_Scratch_2.ogg-13937d380b0a1eb747d714e9b4becd43.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/SFX PACK VOL 2/OGG/Crack_Scratch_2.ogg"
+dest_files=["res://.godot/imported/Crack_Scratch_2.ogg-13937d380b0a1eb747d714e9b4becd43.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

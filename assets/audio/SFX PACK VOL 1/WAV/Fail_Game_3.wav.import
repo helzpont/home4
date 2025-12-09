@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://d08fpbql0d40r"
+path="res://.godot/imported/Fail_Game_3.wav-1171c239a06c30be486299b54141751f.sample"
+
+[deps]
+
+source_file="res://assets/audio/SFX PACK VOL 1/WAV/Fail_Game_3.wav"
+dest_files=["res://.godot/imported/Fail_Game_3.wav-1171c239a06c30be486299b54141751f.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

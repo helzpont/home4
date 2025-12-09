@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cgboohbqyainn"
+path="res://.godot/imported/Coin_Pickup_2.mp3-db71102304bdbd81dcfd7252d45e7637.mp3str"
+
+[deps]
+
+source_file="res://assets/audio/SFX PACK VOL 1/MP3/Coin_Pickup_2.mp3"
+dest_files=["res://.godot/imported/Coin_Pickup_2.mp3-db71102304bdbd81dcfd7252d45e7637.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

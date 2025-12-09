@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://do5l1yut2hf75"
+path="res://.godot/imported/Gun_Lock_2 - 1.ogg-55bdf7fe3d7837566b9d80403f15d29d.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/SFX PACK VOL 1/OGG/Gun_Lock_2 - 1.ogg"
+dest_files=["res://.godot/imported/Gun_Lock_2 - 1.ogg-55bdf7fe3d7837566b9d80403f15d29d.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

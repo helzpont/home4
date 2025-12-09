@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://dobt6v1dwrgp3"
+path="res://.godot/imported/Error_Buzz_3.wav-93ca7e739e9a0f97b5f5cf915b7cbdd6.sample"
+
+[deps]
+
+source_file="res://assets/audio/SFX PACK VOL 2/WAV/Error_Buzz_3.wav"
+dest_files=["res://.godot/imported/Error_Buzz_3.wav-93ca7e739e9a0f97b5f5cf915b7cbdd6.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

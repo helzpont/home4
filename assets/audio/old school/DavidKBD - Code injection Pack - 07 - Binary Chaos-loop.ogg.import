@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://ooupmmpl2r7l"
+path="res://.godot/imported/DavidKBD - Code injection Pack - 07 - Binary Chaos-loop.ogg-2fe83701567f491ef95a96d6cf119b02.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/old school/DavidKBD - Code injection Pack - 07 - Binary Chaos-loop.ogg"
+dest_files=["res://.godot/imported/DavidKBD - Code injection Pack - 07 - Binary Chaos-loop.ogg-2fe83701567f491ef95a96d6cf119b02.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

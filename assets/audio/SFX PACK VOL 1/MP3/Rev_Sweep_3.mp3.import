@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://d3xf4b5p4wtde"
+path="res://.godot/imported/Rev_Sweep_3.mp3-941faf827e6f5d75511ab01960c3b17d.mp3str"
+
+[deps]
+
+source_file="res://assets/audio/SFX PACK VOL 1/MP3/Rev_Sweep_3.mp3"
+dest_files=["res://.godot/imported/Rev_Sweep_3.mp3-941faf827e6f5d75511ab01960c3b17d.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

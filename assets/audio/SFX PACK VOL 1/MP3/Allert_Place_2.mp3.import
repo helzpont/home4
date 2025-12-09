@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dlwttvc7nj1o1"
+path="res://.godot/imported/Allert_Place_2.mp3-3ea621129b3e8d092ba5590c3f4dc673.mp3str"
+
+[deps]
+
+source_file="res://assets/audio/SFX PACK VOL 1/MP3/Allert_Place_2.mp3"
+dest_files=["res://.godot/imported/Allert_Place_2.mp3-3ea621129b3e8d092ba5590c3f4dc673.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

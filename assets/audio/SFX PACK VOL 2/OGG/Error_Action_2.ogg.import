@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://cbxgrdds8gvri"
+path="res://.godot/imported/Error_Action_2.ogg-dcdec509dce89f4e0b9988610667cec6.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/SFX PACK VOL 2/OGG/Error_Action_2.ogg"
+dest_files=["res://.godot/imported/Error_Action_2.ogg-dcdec509dce89f4e0b9988610667cec6.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

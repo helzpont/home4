@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://d4axjc174mllr"
+path="res://.godot/imported/Shot_Gun_3.wav-d20c2a3e09dc1911eeb8a94cc7062921.sample"
+
+[deps]
+
+source_file="res://assets/audio/SFX PACK VOL 2/WAV/Shot_Gun_3.wav"
+dest_files=["res://.godot/imported/Shot_Gun_3.wav-d20c2a3e09dc1911eeb8a94cc7062921.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

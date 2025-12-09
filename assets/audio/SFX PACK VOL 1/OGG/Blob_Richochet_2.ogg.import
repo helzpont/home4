@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://c4k4o8j1pd40l"
+path="res://.godot/imported/Blob_Richochet_2.ogg-22d8b489aa22d557711c2743d0cf4a8b.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/SFX PACK VOL 1/OGG/Blob_Richochet_2.ogg"
+dest_files=["res://.godot/imported/Blob_Richochet_2.ogg-22d8b489aa22d557711c2743d0cf4a8b.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

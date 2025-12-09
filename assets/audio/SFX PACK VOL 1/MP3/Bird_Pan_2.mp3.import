@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://c148h12o2328l"
+path="res://.godot/imported/Bird_Pan_2.mp3-271b746511d290c1634b4640ddc95e15.mp3str"
+
+[deps]
+
+source_file="res://assets/audio/SFX PACK VOL 1/MP3/Bird_Pan_2.mp3"
+dest_files=["res://.godot/imported/Bird_Pan_2.mp3-271b746511d290c1634b4640ddc95e15.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

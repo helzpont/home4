@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://bmctdduhlxx02"
+path="res://.godot/imported/Buzz_Step_2.ogg-4dd9940833b9c792ae36e70685775fa3.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/SFX PACK VOL 2/OGG/Buzz_Step_2.ogg"
+dest_files=["res://.godot/imported/Buzz_Step_2.ogg-4dd9940833b9c792ae36e70685775fa3.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

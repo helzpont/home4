@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://duw3k3bbxi2n3"
+path="res://.godot/imported/DavidKBD - Code injection Pack - 09 - Ghost Steps-loop.ogg-5be1e78113d80f8cc47902a9598aa9b7.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/old school/DavidKBD - Code injection Pack - 09 - Ghost Steps-loop.ogg"
+dest_files=["res://.godot/imported/DavidKBD - Code injection Pack - 09 - Ghost Steps-loop.ogg-5be1e78113d80f8cc47902a9598aa9b7.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

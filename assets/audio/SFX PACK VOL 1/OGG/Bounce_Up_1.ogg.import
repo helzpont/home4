@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://dcj8sn7am8wg5"
+path="res://.godot/imported/Bounce_Up_1.ogg-49711a2139478ce256294c36f23bc12f.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/SFX PACK VOL 1/OGG/Bounce_Up_1.ogg"
+dest_files=["res://.godot/imported/Bounce_Up_1.ogg-49711a2139478ce256294c36f23bc12f.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

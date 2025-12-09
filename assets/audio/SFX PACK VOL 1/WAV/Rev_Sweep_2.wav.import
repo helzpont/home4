@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://di7gxcw8wlrfk"
+path="res://.godot/imported/Rev_Sweep_2.wav-368b59b5faa1d1be2ac1b4ba123f7610.sample"
+
+[deps]
+
+source_file="res://assets/audio/SFX PACK VOL 1/WAV/Rev_Sweep_2.wav"
+dest_files=["res://.godot/imported/Rev_Sweep_2.wav-368b59b5faa1d1be2ac1b4ba123f7610.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

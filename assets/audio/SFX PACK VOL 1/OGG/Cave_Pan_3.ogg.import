@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://mvvepe65u20v"
+path="res://.godot/imported/Cave_Pan_3.ogg-a6e8d5409602a923a180b4e898bdd5ec.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/SFX PACK VOL 1/OGG/Cave_Pan_3.ogg"
+dest_files=["res://.godot/imported/Cave_Pan_3.ogg-a6e8d5409602a923a180b4e898bdd5ec.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://bdjp4ol1lfwfe"
+path="res://.godot/imported/DavidKBD - Code injection Pack - 10 - Space Echoes-loop.ogg-42f983dc3b7fa0fb8377a5882a05012d.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/old school/DavidKBD - Code injection Pack - 10 - Space Echoes-loop.ogg"
+dest_files=["res://.godot/imported/DavidKBD - Code injection Pack - 10 - Space Echoes-loop.ogg-42f983dc3b7fa0fb8377a5882a05012d.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

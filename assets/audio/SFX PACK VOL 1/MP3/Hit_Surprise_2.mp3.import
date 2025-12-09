@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://byln06au6b2bb"
+path="res://.godot/imported/Hit_Surprise_2.mp3-69116b385cfb0a0a4d58fe7ea8dba0a7.mp3str"
+
+[deps]
+
+source_file="res://assets/audio/SFX PACK VOL 1/MP3/Hit_Surprise_2.mp3"
+dest_files=["res://.godot/imported/Hit_Surprise_2.mp3-69116b385cfb0a0a4d58fe7ea8dba0a7.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

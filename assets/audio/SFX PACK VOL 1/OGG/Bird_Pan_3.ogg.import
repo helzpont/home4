@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://cooot0c3y5eis"
+path="res://.godot/imported/Bird_Pan_3.ogg-c667f5ec612972699fcaf3e1b9c5c769.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/SFX PACK VOL 1/OGG/Bird_Pan_3.ogg"
+dest_files=["res://.godot/imported/Bird_Pan_3.ogg-c667f5ec612972699fcaf3e1b9c5c769.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

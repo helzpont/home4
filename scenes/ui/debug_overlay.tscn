@@ -1,0 +1,83 @@
+[gd_scene load_steps=3 format=3 uid="uid://d2y5v6k8m3nxp"]
+
+[ext_resource type="Script" path="res://scripts/ui/debug_overlay.gd" id="1_debug"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_panel"]
+bg_color = Color(0, 0, 0, 0.7)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.5, 0.5, 0.5, 1)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+
+[node name="DebugOverlay" type="CanvasLayer" groups=["debug_ui"]]
+layer = 100
+script = ExtResource("1_debug")
+
+[node name="Panel" type="PanelContainer" parent="."]
+offset_left = 10.0
+offset_top = 10.0
+offset_right = 400.0
+offset_bottom = 300.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_panel")
+
+[node name="VBox" type="VBoxContainer" parent="Panel"]
+layout_mode = 2
+
+[node name="Title" type="Label" parent="Panel/VBox"]
+layout_mode = 2
+text = "=== DEBUG MODE (~ to toggle) ==="
+horizontal_alignment = 1
+
+[node name="FPSLabel" type="Label" parent="Panel/VBox"]
+layout_mode = 2
+text = "FPS: 0"
+
+[node name="HealthLabel" type="Label" parent="Panel/VBox"]
+layout_mode = 2
+text = "Health: 3/3"
+
+[node name="StateLabel" type="Label" parent="Panel/VBox"]
+layout_mode = 2
+text = "State: standing"
+
+[node name="StickLabel" type="Label" parent="Panel/VBox"]
+layout_mode = 2
+text = "Stick: (0.00, 0.00)"
+
+[node name="DirectionLabel" type="Label" parent="Panel/VBox"]
+layout_mode = 2
+text = "Direction: neutral"
+
+[node name="MotionLabel" type="Label" parent="Panel/VBox"]
+layout_mode = 2
+text = "Last Motion: none"
+
+[node name="InputHistoryLabel" type="Label" parent="Panel/VBox"]
+layout_mode = 2
+text = "Input History: "
+autowrap_mode = 2
+
+[node name="KeyboardLabel" type="Label" parent="Panel/VBox"]
+layout_mode = 2
+text = "Keyboard Mode: OFF (press K to toggle)"
+
+[node name="HelpLabel" type="Label" parent="Panel/VBox"]
+layout_mode = 2
+text = "Keyboard: D=forward, A=back, Space=up, S=down"
+autowrap_mode = 2
+
+[node name="StickVisualizer" type="Control" parent="."]
+custom_minimum_size = Vector2(100, 100)
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -120.0
+offset_top = 10.0
+offset_right = -10.0
+offset_bottom = 110.0
+grow_horizontal = 0

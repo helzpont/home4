@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://d0tbpywq3cug2"
+path="res://.godot/imported/Shot_Blunt_23.wav-c001a97db2d320b7cbafdfc48241cdc1.sample"
+
+[deps]
+
+source_file="res://assets/audio/SFX PACK VOL 2/WAV/Shot_Blunt_23.wav"
+dest_files=["res://.godot/imported/Shot_Blunt_23.wav-c001a97db2d320b7cbafdfc48241cdc1.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

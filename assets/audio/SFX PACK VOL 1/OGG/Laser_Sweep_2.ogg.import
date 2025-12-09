@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://ybr1g0q2tbwf"
+path="res://.godot/imported/Laser_Sweep_2.ogg-49edb05e6e9ee2e080b018b4b4515e77.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/SFX PACK VOL 1/OGG/Laser_Sweep_2.ogg"
+dest_files=["res://.godot/imported/Laser_Sweep_2.ogg-49edb05e6e9ee2e080b018b4b4515e77.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

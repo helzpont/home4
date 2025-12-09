@@ -1,0 +1,25 @@
+Spearwoman
+
+Idle size animation is 27x50
+
+Contains the following animations:
+
+Idle - 8 Frames, Walk - 8 Frames, Run - 8 Frames, Slide - 8 Frames, Crouch - 6 Frames
+, CrouchAttack - 5 Frames, Jump - 3 Frames, JumpToFall - 3 Frames, Fall - 3 Frames
+, JumpAttack - 5 Frames, Attack1 - 5 Frames, Attack2 - 5 Frames, Attack3 - 6 Frames
+, Attack Spell - 14 Frames, Spell - 11 Frames, Spell Slam - 20 Frames
+, IdleBlock - 16 Frames, Block - 4 Frames
+, LadderClimb - 8 Frames, WallHang - 8 Frames, WallClimb - 5 Frames, Dash - 6 Frames
+, Transformation - 15 Frames, Hit - 4 Frames, Death - 9 Frames.
+
+
+Spearwoman Lightning spear
+
+Idle size animation is 32x50
+
+Contains the following animations:
+
+Idle - 8 Frames, Walk - 8 Frames, Run - 8 Frames, Slide - 8 Frames, Crouch - 9 Frames, CrouchAttack - 5 Frames, Jump - 3 Frames, JumpToFall - 3 Frames, Fall - 3 Frames, JumpAttack - 5 Frames, Attack1 - 5 Frames, Attack2 - 5 Frames, Attack3 - 6 Frames, Attack Spell - 14 Frames, Spell - 11 Frames, Spell Slam - 22 Frames, IdleBlock - 16 Frames, Block - 4 Frames, LadderClimb - 8 Frames, WallHang - 8 Frames, WallClimb - 5 Frames, Dash - 6 Frames, Transformation out - 7 Frames, Hit - 4 Frames, Death - 9 Frames.
+
+
+LICENCE: This asset pack can be used in both free and commercial projects. You can modify it to suit your own needs. Credit is not necessary, but appreciated. You may not redistribute it or resell it.

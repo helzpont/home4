@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://cwq72q4bjasxl"
+path="res://.godot/imported/Buzz_Step_3.wav-7e062e337c6dd001387e70efa688f00a.sample"
+
+[deps]
+
+source_file="res://assets/audio/SFX PACK VOL 2/WAV/Buzz_Step_3.wav"
+dest_files=["res://.godot/imported/Buzz_Step_3.wav-7e062e337c6dd001387e70efa688f00a.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2
